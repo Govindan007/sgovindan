@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import SmoothScroller from "@/components/layout/SmoothScroller";
 import Preloader from "@/components/animations/Preloader";
+import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -58,9 +59,11 @@ export default function RootLayout({
           <Preloader />
           <Navbar />
           {children}
+          <Analytics />
         </SmoothScroller>
       </body>
     </html>
   );
 }
+
 
